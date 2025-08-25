@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap');
+/* NavBar Styles */
+.navbar {
+  width: 100%;
+  background: linear-gradient(90deg, #4f5d75 60%, #2d3142 100%);
+  padding: 0 0 0 0;
+  box-shadow: 0 2px 8px rgba(45,49,66,0.07);
+  border-bottom: 5px solid #ef8354;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  display: flex;
+  align-items: center;
+  min-height: 60px;
+  z-index: 10;
+}
+.navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 36px; /* Increased gap between navbar links */
+  padding: 0 24px;
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px; /* Adjusted font size */
+  font-weight: 600; /* Adjusted font weight */
+  margin: 0 10px; /* Adjusted margin */
+  letter-spacing: 0.5px;
+  padding: 8px 0;
+  transition: color 0.18s, border-bottom 0.18s;
+  border-bottom: 2.5px solid transparent;
+  position: relative;
+  border-radius: 4px; /* Added border radius for subtle hover effect */
+  transition: color 0.18s, border-bottom 0.18s, background 0.18s; /* Added background transition */
+}
+.navbar a:last-child {
+  margin-right: 0;
+}
+.navbar a:hover, .navbar a.active {
+  color: #ef8354;
+  border-bottom: 2.5px solid #ef8354;
+  background: rgba(239,131,84,0.08); /* Added subtle hover effect */
+}
+
+@media (max-width: 600px) {
+  .navbar-inner {
+    padding: 0 8px;
+  }
+  .navbar a {
+    font-size: 1rem;
+    margin-right: 16px;
+    padding: 6px 0;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e3e6f3 100%);
+  color: #22223b;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 2vw 2vw 4vw 2vw;
+  box-sizing: border-box;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  color: #3a3a5a;
+  margin-bottom: 0.5em;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #2d3142;
+  text-shadow: 0 2px 8px rgba(45,49,66,0.07);
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4f5d75;
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #22223b;
+}
+
+label, select, option {
+  font-size: 1rem;
+  color: #22223b;
+}
+
+select {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #bfc0c0;
+  background: #f7f7ff;
+  margin-left: 8px;
+  font-size: 1rem;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  width: 100%;
+  max-width: 1400px;
+}
+
+.product-card {
+  border: 1.5px solid #bfc0c0;
+  border-radius: 14px;
+  padding: 18px 14px 16px 14px;
+  width: 100%;
+  max-width: 260px;
+  background: linear-gradient(120deg, #f7f7ff 60%, #e3e6f3 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  transition: box-shadow 0.2s, border-color 0.2s;
+  box-shadow: 0 2px 8px rgba(45,49,66,0.04);
+}
+.product-card:hover {
+  box-shadow: 0 4px 18px rgba(45,49,66,0.13);
+  border-color: #4f5d75;
+}
+
+.product-card img {
+  border-radius: 8px;
+  background: #fff;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 4px rgba(45,49,66,0.07);
+}
+
+.product-card button {
+  margin-top: 10px;
+  padding: 8px 18px;
+  background: linear-gradient(90deg, #4f5d75 60%, #2d3142 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  box-shadow: 0 1px 4px rgba(45,49,66,0.09);
+}
+.product-card button:hover {
+  background: linear-gradient(90deg, #ef8354 60%, #f9dc5c 100%);
+  color: #22223b;
+  transform: translateY(-2px) scale(1.04);
+}
+
+.product-card p {
+  margin: 4px 0;
+  font-size: 0.98rem;
+  color: #555;
+}
+
+.product-card .product-category {
+  color: #4f5d75;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.product-card .product-price {
+  color: #ef8354;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.product-card .product-rating {
+  color: #f9dc5c;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .main-content {
+    padding: 2vw 0.5vw 4vw 0.5vw;
+  }
+  .product-list {
+    gap: 12px;
+  }
+  .product-card {
+    max-width: 95vw;
+    padding: 10px;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  h2 {
+    font-size: 1.1rem;
+  }
+}
